@@ -4,75 +4,94 @@
 
 # Hello — Welcome 👋
 
-I’m **Ryan**, building real-world systems at the intersection of **transportation, land, risk, and decentralized infrastructure**.
+I’m **Ryan**, building practical systems at the intersection of **mobility, operations, technology, land, and decentralized infrastructure**.
 
-This GitHub reflects active work across **Kingdom Compass Holdings**, mobility operations at **Circuit of the Americas (COTA)**, and the development of **scalable, asset-backed platforms** that bridge physical and digital worlds.
-
----
-
-## 🚧 Current Focus
-### Kingdom Compass Holdings
-**Founder / Operator**
-
-- Event transportation & mobility systems  
-- Asset-backed real estate + land control strategies  
-- Insurance-aware operations (fleet modernization, captive structures)  
-- Premium experience logistics (COTA, F1, major live events)  
-
-This work is **operational, regulated, and live** — not theoretical.
+This GitHub is a working portfolio of experiments, platforms, and operating systems designed to connect the digital world with real-world services.
 
 ---
 
-## 🧭 Active Initiatives
+## 🚀 Explore the Companies
 
-### 🚗 COTA Mobility & Experience Accelerator
-A real-world testing program for:
-- Event transportation at scale  
-- Fleet + driver performance under peak load  
-- Insurance-grade operational data  
-- Premium guest experiences leading into Formula 1 Austin  
-
-Built in partnership with venue operators and private clubs (incl. T11).
-
----
-
-### 🌍 NFV Network
-🔗 https://github.com/JesuscoinsIII/NFV-Network  
-
-A framework exploring:
-- Coordination of real-world contributors  
-- Transport, logistics, and incentive design  
-- Regenerative and impact-aligned infrastructure  
-
----
-
-### 🏗 Kingdom Compass Control Plane
-🔗 https://github.com/JesuscoinsIII/kingdom-compass-control-plane  
-
-Internal tooling and architecture for:
-- Asset coordination  
-- Operations oversight  
-- Risk-aware scaling  
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://OSCommercial.com"><strong>OS COMMERCIAL</strong></a><br/>
+      Commercial services, operations, and facility solutions.
+    </td>
+    <td align="center" width="50%">
+      <a href="https://arvamobility.com"><strong>ARVA MOBILITY</strong></a><br/>
+      Mobility coordination and transportation partner networks.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://longhornwinetours.com"><strong>LONGHORN WINE TOURS</strong></a><br/>
+      Private transportation and Texas wine-country experiences.
+    </td>
+    <td align="center" width="50%">
+      <a href="https://reimagineranch.org"><strong>REIMAGINE RANCH</strong></a><br/>
+      A place to explore regenerative land, community, and possibility.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## ⚡ What I Care About
-- Regenerative transportation  
-- Land as infrastructure, not speculation  
-- Systems that survive regulation and underwriting  
-- Making hard things real, not just “cool”  
+## 🧪 Featured Projects & Recent Builds
 
-I’m interested in work that **holds up in the physical world**.
+### 🌐 NFV Network
+[Explore the NFV-Network repository](https://github.com/JesuscoinsIII/NFV-Network) · [NFVNetwork.xyz](https://nfvnetwork.xyz)
+
+A developing framework for decentralized coordination and connected infrastructure, exploring:
+- Network participation and contributor coordination
+- Blockchain-enabled applications and incentive models
+- IoT connectivity and scalable infrastructure concepts
+
+### 🚌 Hack the Bus — ETHDenver Prototype
+[Explore RegenTrail-Modal](https://github.com/JesuscoinsIII/RegenTrail-Modal)
+
+An early hackathon prototype built around the Hack the Bus concept. The repository captures an initial interactive web experiment and a starting point for future mobility-focused ideas.
+
+### 🧭 Kingdom Compass Control Plane
+[View repository](https://github.com/JesuscoinsIII/kingdom-compass-control-plane) *(private / internal)*
+
+Internal architecture and tooling concepts for:
+- Asset and project coordination
+- Operational visibility
+- Risk-aware growth and execution
 
 ---
 
-## 📫 Contact & Networks
+## 🏁 Real-World Mobility & Operations
 
-- **ENS:** https://nfvnetwork.eth  
-- **Greenpill Network:** https://discord.gg/adKJJbZz  
+### COTA Mobility & Experience
+Building on hands-on transportation and event-operations experience, including premium guest logistics and high-demand event environments.
 
-(If you’re reaching out, clarity > hype.)
+### Connected Operating Systems
+Exploring how software, AI-assisted workflows, partner networks, and operational data can make service businesses more responsive and easier to scale.
 
 ---
 
-_This repository represents active, evolving work. Expect iteration._
+## 🧭 Areas of Focus
+
+- Mobility, transportation, and event logistics
+- Commercial operations and facility services
+- Decentralized infrastructure and Web3
+- Regenerative land and community projects
+- AI-enabled workflows and connected systems
+- Asset coordination, risk, and operational resilience
+
+---
+
+## 🤝 Connect & Explore
+
+- **GitHub:** [@JesuscoinsIII](https://github.com/JesuscoinsIII)
+- **OS Commercial:** [OSCommercial.com](https://OSCommercial.com)
+- **ARVA Mobility:** [arvamobility.com](https://arvamobility.com)
+- **Longhorn Wine Tours:** [longhornwinetours.com](https://longhornwinetours.com)
+- **Reimagine Ranch:** [reimagineranch.org](https://reimagineranch.org)
+- **NFV Network:** [nfvnetwork.xyz](https://nfvnetwork.xyz)
+
+---
+
+_This portfolio is a snapshot of work in progress. The goal is simple: build useful technology, connect it to real operations, and make good ideas work in the real world._
